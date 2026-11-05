@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>作品紹介 | のり</title>
+  <meta name="description" content="展示・イベント向けのWebアプリやブラウザゲームを作っています。納品した作品と、対応できる内容を紹介します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+  <a class="skip" href="#works">本文へ移動</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-name" href="#top">のり</a>
+      <nav aria-label="ページ内のリンク">
+        <ul class="nav">
+          <li><a href="#works">実績</a></li>
+          <li><a href="#samples">技術サンプル</a></li>
+          <li><a href="#studies">自主制作</a></li>
+          <li><a href="#skills">できること</a></li>
+          <li><a href="#contact">連絡先</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 自己紹介：展示キャプションの形 -->
+    <section class="intro wrap" aria-labelledby="intro-title">
+      <div class="plate plate-intro">
+        <h1 id="intro-title" class="intro-name">のり</h1>
+        <p class="intro-lead">展示・イベント向けのWebアプリと、ブラウザで動くゲームを作っています。</p>
+        <dl class="caption">
+          <div><dt>つくるもの</dt><dd>Webアプリ、ブラウザゲーム、Electron の Windows アプリ</dd></div>
+          <div><dt>技術</dt><dd><span lang="en">HTML / CSS / JavaScript</span>（ライブラリなし）、<span lang="en">Electron</span>、<span lang="en">Node.js</span>、<span lang="en">PowerShell</span></dd></div>
+          <div><dt>言語</dt><dd>日本語（母語）、韓国語（ビジネス可・TOPIK 5級）、英語（技術文書の読解、簡単なやり取り）</dd></div>
+          <div><dt>稼働</dt><dd>在宅、平日夜と土日（週5〜8時間）</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 実績 -->
+    <section id="works" class="section wrap" aria-labelledby="works-title">
+      <h2 id="works-title" class="section-title">実績</h2>
+      <p class="section-note">いずれも展示会向けに、開発を一人で担当して納品した作品です。画面とクライアントとのやり取りは韓国語で、Windows の実機で動作を確認しています。展示会名などは伏せています。</p>
+
+      <article class="work" aria-labelledby="w1">
+        <figure class="work-media">
+          <img src="images/face-it-02-wall.png" alt="Face it の壁の画面。家族ごとのキャラクターが輪の上に並んでいる" loading="lazy" data-placeholder="画像を準備中です">
+        </figure>
+        <div class="plate work-plate">
+          <h3 id="w1" class="work-title" lang="en">Face it</h3>
+          <p class="work-kind">参加型Webアプリ</p>
+          <p class="work-desc">来場者がタブレットで描いた家族のキャラクターが、プロジェクターで映した壁の画面に現れます。最初は1人用として作り、方針変更の依頼を受けて家族版に作り変えました。</p>
+          <ul class="work-points">
+            <li>1台のPCにつないだタブレットとプロジェクターの2画面を、<span lang="en">BroadcastChannel</span> で連携</li>
+            <li>起動時に2つのウィンドウをそれぞれの画面へ自動で配置して全画面にする仕組み（<span lang="en">PowerShell</span>）</li>
+            <li>ハングルを入力できる、アプリ内のキーボード</li>
+            <li>ペン・タッチ・マウスで描ける描画画面</li>
+          </ul>
+          <dl class="caption">
+            <div><dt>担当</dt><dd>仕様のすり合わせ、実装、<br>動作確認、修正</dd></div>
+            <div><dt>期間</dt><dd>2026年9月〜11月</dd></div>
+            <div><dt>技術</dt><dd lang="en">HTML / CSS / JavaScript, Canvas 2D, Pointer Events, BroadcastChannel, localStorage, PowerShell</dd></div>
+          </dl>
+          <p class="work-video"><a href="https://youtu.be/jJeBVEYyHOw" target="_blank" rel="noopener">操作の動画を見る（YouTube・約1分）</a></p>
+        </div>
+      </article>
+
+      <article class="work" aria-labelledby="w2">
+        <figure class="work-media">
+          <img src="images/room-makeover-02-decorated.png" alt="room-makeover の画面。子ども部屋に家具やおもちゃが置かれている" loading="lazy" data-placeholder="画像を準備中です">
+        </figure>
+        <div class="plate work-plate">
+          <h3 id="w2" class="work-title" lang="en">room-makeover</h3>
+          <p class="work-kind">幼児向けブラウザゲーム</p>
+          <p class="work-desc">2〜5歳の子どもが、タッチ操作で壁紙・床・家具・おもちゃを置いて部屋を飾るゲームです。</p>
+          <ul class="work-points">
+            <li>家具やおもちゃなど57種類のアイテムの絵を、画像を使わずコードで描画</li>
+            <li>マス目に合わせて置く仕組みと、家具の上に小物を重ねて置ける仕組み</li>
+            <li>キャラクター画像の背景の透過・切り分け・大きさ合わせを行うツールを <span lang="en">Node.js</span> で自作</li>
+            <li>キャラクターの絵は、クライアントの了承を得て生成AI（<span lang="en">Google Gemini</span>）で作成</li>
+          </ul>
+          <dl class="caption">
+            <div><dt>担当</dt><dd>仕様のすり合わせ、実装、<br>動作確認、修正</dd></div>
+            <div><dt>期間</dt><dd>2026年9月〜10月</dd></div>
+            <div><dt>技術</dt><dd lang="en">HTML / CSS / JavaScript, SVG, Web Audio API, Pointer Events, Node.js</dd></div>
+          </dl>
+          <p class="work-video"><a href="https://youtu.be/3av2mcPvFsg" target="_blank" rel="noopener">操作の動画を見る（YouTube・約1分30秒）</a></p>
+        </div>
+      </article>
+
+      <article class="work" aria-labelledby="w3">
+        <figure class="work-media">
+          <img src="images/family-photobooth-03-result.png" alt="family-photobooth で撮影した4枚の写真がフレームと合成された画像" loading="lazy" data-placeholder="画像を準備中です">
+        </figure>
+        <div class="plate work-plate">
+          <h3 id="w3" class="work-title" lang="en">family-photobooth</h3>
+          <p class="work-kind">写真撮影アプリ（Windows）</p>
+          <p class="work-desc">カメラで4回撮影し、フレームと合成した写真をその場で印刷するアプリです。<span lang="en">HTML / CSS / JavaScript</span> で作った画面を、<span lang="en">Electron</span> でパッケージ化し、Windows アプリとして動くようにしました。</p>
+          <ul class="work-points">
+            <li>Windows の印刷ジョブを監視して印刷の完了を確認し、用紙切れなどのエラーを画面に表示</li>
+            <li>撮影前の同意画面と、PC内の写真を24時間後に自動で削除する仕組み</li>
+            <li>カメラ・プリンターの選択やテスト印刷ができる、PINつきの管理者メニュー</li>
+            <li><span lang="en">GitHub Actions</span> で Windows 用インストーラーを自動で作り、インストールから削除までを自動でテスト</li>
+          </ul>
+          <dl class="caption">
+            <div><dt>担当</dt><dd>仕様のすり合わせ、実装、<br>動作確認、修正</dd></div>
+            <div><dt>期間</dt><dd>2026年10月</dd></div>
+            <div><dt>技術</dt><dd lang="en">Electron, JavaScript (ES Modules), WebRTC, Canvas, Web Audio API, PowerShell, GitHub Actions</dd></div>
+          </dl>
+          <p class="work-video"><a href="https://youtu.be/5-5OEhmA7ws" target="_blank" rel="noopener">操作の動画を見る（YouTube・約40秒）</a></p>
+        </div>
+      </article>
+
+      <!--
+        開発中のメディアアート作品2点は、完成して作家の公開許可が出たらここに追加する。
+        上の <article class="work"> をコピーして使う。作家名・作品名などは、許可の範囲で書く。
+      -->
+    </section>
+
+    <!-- 技術サンプル -->
+    <section id="samples" class="section wrap" aria-labelledby="samples-title">
+      <h2 id="samples-title" class="section-title">技術サンプル（自主制作）</h2>
+      <p class="section-note">本業で経験した分野を、架空のデータで作り直したサンプルです。案件の実績ではありません。コードは、ご希望があればお見せできます。</p>
+
+      <article class="work" aria-labelledby="s1">
+        <figure class="work-media">
+          <img src="images/sample-excel-python.png" alt="バラバラな支店ファイルを Python でそろえ、Excel で集計表にするまでの流れ" loading="lazy" data-placeholder="画像を準備中です">
+        </figure>
+        <div class="plate work-plate">
+          <h3 id="s1" class="work-title">月次売上レポートの自動化</h3>
+          <p class="work-kind"><span lang="en">Excel VBA × Python</span></p>
+          <p class="work-desc">支店ごとに形式がバラバラな売上ファイルを Python で1つの表にそろえ、Excel のボタンで集計表と支店別の報告書（PDF）まで作ります。</p>
+          <ul class="work-points">
+            <li>列名・日付・金額の書き方や文字コードのちがいを自動でそろえる</li>
+            <li>読めなかった行は、ファイル名・行番号・理由つきで一覧に出す</li>
+            <li>フォルダやシート名は設定シートにまとめ、列は見出しの名前で探す</li>
+            <li>整形の処理に自動テスト（<span lang="en">pytest</span>）を付けた</li>
+          </ul>
+          <dl class="caption">
+            <div><dt>種類</dt><dd>自主制作（データはすべて架空）</dd></div>
+            <div><dt>技術</dt><dd lang="en">Python (pandas, openpyxl, pytest), Excel VBA</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="work" aria-labelledby="s2">
+        <figure class="work-media">
+          <img src="images/sample-wordpress.png" alt="WordPress サイトの修正前と修正後のスマートフォン画面の比較" loading="lazy" data-placeholder="画像を準備中です">
+        </figure>
+        <div class="plate work-plate">
+          <h3 id="s2" class="work-title">WordPress 既存サイトの修正</h3>
+          <p class="work-kind">スマホ表示の崩れ・料金表の反映</p>
+          <p class="work-desc">前の制作者から引き継いだ架空の教室サイトという想定で、4種類・9か所の不具合を直しました。</p>
+          <ul class="work-points">
+            <li>スマホでメニューが開かない、画像・表・住所のはみ出し、ページ内リンクで見出しが隠れる不具合を修正</li>
+            <li>管理画面で料金を変えてもトップページに反映されない問題を直し、料金を1か所で更新できるように</li>
+            <li>親テーマは書き換えず子テーマで修正。<br>バックアップ → テスト環境で修正 → 確認 → 本番に反映<br>の手順で、サイトを止めずに直す</li>
+            <li>お客さま向けの料金変更の手順書を用意</li>
+          </ul>
+          <dl class="caption">
+            <div><dt>種類</dt><dd>自主制作（サイトはすべて架空）</dd></div>
+            <div><dt>技術</dt><dd lang="en">WordPress, PHP, CSS</dd></div>
+          </dl>
+        </div>
+      </article>
+    </section>
+
+    <!-- 自主制作 -->
+    <section id="studies" class="section wrap" aria-labelledby="studies-title">
+      <h2 id="studies-title" class="section-title">自主制作（UIデザイン）</h2>
+      <p class="section-note">案件ではなく、自分で企画して作ったデザインです。<span lang="en">Figma</span> と <span lang="en">Illustrator</span> で制作し、コーディングによる実装はしていません。</p>
+
+      <ul class="studies">
+        <li class="study">
+          <figure class="study-media">
+            <img src="images/stucon.png" alt="StuCon のアプリ画面のデザイン" loading="lazy" data-placeholder="画像を準備中です">
+          </figure>
+          <h3 class="study-title" lang="en">StuCon</h3>
+          <p class="study-desc">大学生向けの情報共有アプリ。<span class="nw">アンケート調査</span>、<span class="nw">ペルソナ</span>、<span class="nw">カスタマージャーニーマップ</span>、<span class="nw">UI設計</span>、<span class="nw">プロトタイプ。</span></p>
+          <p class="study-meta">約2か月・1人</p>
+        </li>
+        <li class="study">
+          <figure class="study-media">
+            <img src="images/cloud-course.png" alt="Cloud Course のアプリ画面のデザイン" loading="lazy" data-placeholder="画像を準備中です">
+          </figure>
+          <h3 class="study-title" lang="en">Cloud Course</h3>
+          <p class="study-desc">オンラインレッスンのアプリ。<span class="nw">インタビュー</span>、<span class="nw">ペルソナ</span>、<span class="nw">UI設計</span>、<span class="nw">プロトタイプ。</span></p>
+          <p class="study-meta">約1か月・1人</p>
+        </li>
+        <li class="study">
+          <figure class="study-media">
+            <img src="images/ecomoneys.png" alt="EcoMoneyS のアプリ画面のデザイン" loading="lazy" data-placeholder="画像を準備中です">
+          </figure>
+          <h3 class="study-title" lang="en">EcoMoneyS</h3>
+          <p class="study-desc">貯金額に応じて動物が育つ、貯金習慣化アプリ。<span class="nw">インタビュー</span>、<span class="nw">ペルソナ</span>、<span class="nw">UI設計</span>、<span class="nw">プロトタイプ。</span></p>
+          <p class="study-meta">約1週間・1人</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- できること -->
+    <section id="skills" class="section wrap" aria-labelledby="skills-title">
+      <h2 id="skills-title" class="section-title">できること</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Web・JavaScript</h3>
+          <ul>
+            <li>既存の JavaScript の修正、機能の追加</li>
+            <li>展示・イベント用のWebアプリ（複数画面の連携、自動起動など会場での運用まで）</li>
+            <li>ブラウザゲーム、タッチ操作のあるコンテンツ</li>
+            <li>Electron での Windows アプリ（カメラ、印刷との連携）</li>
+            <li>HTML / CSS のコーディング、スマートフォン表示の修正</li>
+            <li>WordPress サイト・PHP の小さな修正</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>業務システム・生成AI</h3>
+          <ul>
+            <li>Access VBA の改修、不具合の原因調査</li>
+            <li>Excel VBA でのツール作成・修正</li>
+            <li>生成AIのプロンプトの作成・調整、精度の検証</li>
+            <li>SQL（MySQL / MariaDB）でのデータの抽出・集計</li>
+            <li>テスト仕様書・手順書の作成、テストの実施</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>韓国語</h3>
+          <ul>
+            <li>Web・アプリの韓国語化（翻訳と実装をまとめて）</li>
+            <li>IT・Web分野の日本語⇔韓国語の翻訳</li>
+            <li>韓国の取引先とのメール・チャットのサポート</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">本業での経験</h3>
+      <p class="prose">本業はITエンジニアです。生成AIの選定と精度検証（要件定義からテストまで）、Python による検証ツールの開発（約4か月）、Accessシステムの改修（約5か月）、Excel VBA を使った開発（約3か月）、Webサイトの改修（約3か月・要件定義から実装まで）、Webシステムのテスト（約3か月）などを担当しています。</p>
+    </section>
+
+    <!-- 進め方と連絡先 -->
+    <section id="contact" class="section wrap" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="section-title">進め方と連絡先</h2>
+      <ul class="prose-list">
+        <li>作業の前に仕様と確認事項を整理してお送りし、認識をそろえてから進めます。</li>
+        <li>作業時間を見積もり、無理のない納期をご提案します。<span class="nw">進み具合は</span><span class="nw">区切りごとに</span><span class="nw">ご報告します。</span></li>
+        <li>メッセージは気づき次第お返しします。ウェブ会議は平日夜と土日に対応できます。</li>
+      </ul>
+      <p class="prose">お仕事のご相談は、クラウドワークスのメッセージからお願いします。</p>
+      <ul class="contact-links">
+        <li><a href="https://crowdworks.jp/public/employees/6743784" target="_blank" rel="noopener">クラウドワークスのプロフィール</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <small>&copy; <span id="year">2026</span> のり</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>
